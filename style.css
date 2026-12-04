@@ -39,6 +39,26 @@ main {
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
+/* Top navigation */
+.topnav {
+  border-bottom: 1px solid var(--rule);
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.topnav .brand { font-weight: 700; color: var(--accent); font-size: 1.1rem; }
+.navlinks a { margin-left: 22px; color: var(--muted); font-weight: 600; }
+.navlinks a:first-child { margin-left: 0; }
+.navlinks a.active, .navlinks a:hover { color: var(--accent); text-decoration: none; }
+.page-title { margin-top: 0; }
+.placeholder { color: var(--muted); font-style: italic; }
+main { padding-top: 32px; }
+
 /* Header */
 .profile {
   display: flex;
